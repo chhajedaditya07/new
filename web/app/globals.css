@@ -1,0 +1,31 @@
+:root { --ink: #2a1a1f; --paper: #fbf7f2; --accent: #7a1533; --line: #e6d9cc; --muted: #6f5f62; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.55 system-ui, sans-serif; }
+a { color: inherit; }
+header, main, footer { max-width: 68rem; margin: 0 auto; padding: 1rem 1.25rem; }
+header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); }
+footer { border-top: 1px solid var(--line); color: var(--muted); margin-top: 3rem; }
+main { min-height: 70vh; }
+h1, h2, .brand { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; text-wrap: balance; }
+h2 { font-size: 1.15rem; margin: .75rem 0 0; }
+.brand { font-size: 1.4rem; text-decoration: none; color: var(--accent); }
+.muted { color: var(--muted); }
+.error { color: #a40000; }
+.price { font-size: 1.3rem; font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
+.chips a { padding: .5rem 1rem; border: 1px solid var(--line); border-radius: 2rem; text-decoration: none; }
+.chips a[aria-current] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.grid { list-style: none; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
+.grid a { text-decoration: none; }
+.grid p { margin: .25rem 0; }
+.swatch { aspect-ratio: 3 / 4; border-radius: .5rem; background-image: repeating-linear-gradient(135deg, transparent 0 14px, rgb(255 215 140 / .16) 14px 16px); }
+.two { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); align-items: start; }
+.lines { list-style: none; padding: 0; }
+.lines li { display: flex; justify-content: space-between; gap: 1rem; padding: .75rem 0; border-bottom: 1px solid var(--line); }
+.stepper { display: flex; align-items: center; gap: .75rem; }
+.stepper button { width: 2.75rem; height: 2.75rem; border: 1px solid var(--line); border-radius: .4rem; background: #fff; font-size: 1.2rem; cursor: pointer; }
+label { display: block; margin-bottom: .9rem; font-weight: 600; }
+input, textarea { display: block; width: 100%; margin-top: .25rem; padding: .65rem; font: inherit; border: 1px solid var(--line); border-radius: .4rem; background: #fff; }
+.button { background: var(--accent); color: #fff; border: 0; border-radius: .4rem; padding: .8rem 1.5rem; font: inherit; font-weight: 600; cursor: pointer; }
+.button:disabled { opacity: .6; cursor: progress; }
+:focus-visible { outline: 3px solid #c98a1b; outline-offset: 2px; }
